@@ -1,0 +1,16 @@
+{
+  "total_files": 410,
+  "mlo_high_quality_count": 202,
+  "mlo_medium_quality_count": 4,
+  "mlo_low_quality_count": 0,
+  "cc_high_quality_count": 136,
+  "cc_medium_quality_count": 39,
+  "cc_low_quality_count": 29,
+  "unknown_view_count": 0,
+  "preprocessing_issues_count": 0,
+  "quality_threshold_used": 0.7,
+  "recommended_mlo_training_set_size": 202,
+  "recommended_cc_training_set_size": 136,
+  "total_recommended_training_size": 338,
+  "mlo_cc_balance_ratio": 1.485294117537846
+}
